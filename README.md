@@ -98,50 +98,73 @@ Software Engineer<br/>
 <table>
 <tr>
 <td width="50%" valign="top">
+  <h3>🎧 <a href="https://github.com/Hitendra15/realtime-helpdesk">Real-Time Customer Support & Helpdesk System</a></h3>
+  <p>Django-based helpdesk application featuring ticket management, role-based access, real-time chat, WebSocket notifications, and asynchronous email processing.</p>
+  <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
+  <img src="https://img.shields.io/badge/-DRF-A30000?style=flat-square" alt="DRF" />
+  <img src="https://img.shields.io/badge/-Channels-654FF0?style=flat-square" alt="Django Channels" />
+  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/-Celery-37814A?logo=celery&logoColor=white&style=flat-square" alt="Celery" />
+  <img src="https://img.shields.io/badge/-WebSockets-010101?style=flat-square" alt="WebSockets" />
+</td>
+<td width="50%" valign="top">
   <h3>🗂️ <a href="https://github.com/Hitendra15/trello-clone-api">Trello Clone API</a></h3>
-  <p>Task management app with boards, lists and cards, secured with JWT.</p>
+  <p>Task management application with boards, lists, and cards, secured with JWT authentication.</p>
   <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
   <img src="https://img.shields.io/badge/-DRF-A30000?style=flat-square" alt="DRF" />
   <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/-JWT-000000?logo=jsonwebtokens&logoColor=white&style=flat-square" alt="JWT" />
   <img src="https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB&style=flat-square" alt="React" />
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
   <h3>🔐 <a href="https://github.com/Hitendra15/django-auth-api">Django Auth API</a></h3>
-  <p>Authentication system with registration, login, JWT and password reset.</p>
+  <p>Authentication system with user registration, login, JWT authentication, and password reset functionality.</p>
   <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
   <img src="https://img.shields.io/badge/-DRF-A30000?style=flat-square" alt="DRF" />
   <img src="https://img.shields.io/badge/-JWT-000000?logo=jsonwebtokens&logoColor=white&style=flat-square" alt="JWT" />
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>🎓 <a href="https://github.com/Hitendra15/itdigitech-learning-platform">ITDigiTech Learning Platform</a></h3>
   <p>Learning management platform with course management and payment integration.</p>
   <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
   <img src="https://img.shields.io/badge/-Payments-635BFF?style=flat-square" alt="Payments" />
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
   <h3>🥗 <a href="https://github.com/Hitendra15/macro-tracker">Macro Tracker</a></h3>
-  <p>Macronutrient tracker with meal logging, analytics and live dashboards.</p>
+  <p>Macronutrient tracking application with meal logging, analytics, and interactive dashboards.</p>
   <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
   <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/-Chart.js-FF6384?logo=chartdotjs&logoColor=white&style=flat-square" alt="Chart.js" />
   <img src="https://img.shields.io/badge/-AJAX-0769AD?style=flat-square" alt="AJAX" />
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>🛒 <a href="https://github.com/Hitendra15/ecommerce">E-Commerce</a></h3>
-  <p>Full-stack store with cart, checkout and product management.</p>
+  <p>Full-stack e-commerce application with shopping cart, checkout, and product management.</p>
   <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
   <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square" alt="HTML5" />
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
   <h3>📄 <a href="https://github.com/Hitendra15/cv-generator">CV Generator</a></h3>
-  <p>Resume builder with one-click PDF export.</p>
+  <p>Resume builder application with one-click PDF export functionality.</p>
   <img src="https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square" alt="Django" />
-  <img src="https://img.shields.io/badge/-PDF%20Export-EC1C24?style=flat-square" alt="PDF export" />
+  <img src="https://img.shields.io/badge/-PDF%20Export-EC1C24?style=flat-square" alt="PDF Export" />
+</td>
+<td width="50%" valign="top">
+  <h3>🚀 More Projects</h3>
+  <p>Explore my GitHub repositories for more backend development projects and experiments.</p>
+  <a href="https://github.com/Hitendra15?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Repositories-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
+  </a>
 </td>
 </tr>
 </table>
