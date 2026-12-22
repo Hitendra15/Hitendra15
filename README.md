@@ -7,7 +7,7 @@
   </a>
 
   <p>
-    <img src="https://img.shields.io/badge/Experience-4%2B%20Years-2c5364?style=for-the-badge" alt="Experience" />
+    <img src="https://img.shields.io/badge/Experience-3%2B%20Years-2c5364?style=for-the-badge" alt="Experience" />
     <img src="https://img.shields.io/badge/Location-Pune%2C%20India-203a43?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
     <img src="https://img.shields.io/badge/Open%20to-Opportunities-2ea44f?style=for-the-badge" alt="Open to opportunities" />
   </p>
@@ -30,7 +30,7 @@
 <tr>
 <td width="62%" valign="top">
 
-Backend Developer with 4 years of experience building web applications and backend systems using Python, Django, PHP and Laravel. I enjoy designing database-driven applications, building clean REST APIs, implementing secure authentication and writing maintainable software. Currently working at Chat360 on Django-based enterprise applications.
+Backend Developer with 3+ years of experience building web applications and backend systems using Python, Django, PHP and Laravel. I enjoy designing database-driven applications, building clean REST APIs, implementing secure authentication and writing maintainable software. Currently working at Chat360 on Django-based enterprise applications.
 
 - 🔭 Building: Vendor Management System
 - 🌱 Learning: Django Channels, WebSockets, System Design
@@ -169,12 +169,6 @@ Software Engineer<br/>
 </tr>
 </table>
 
-<div align="center">
-  <a href="https://github.com/Hitendra15?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-→-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
-  </a>
-</div>
-
 ---
 
 ## GitHub Stats
@@ -208,6 +202,9 @@ Software Engineer<br/>
 <div align="center">
   <p>Open to backend roles and interesting Django projects. Let's talk.</p>
 
+  <a href="https://hitendra-marathe.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-2c5364?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="mailto:hitendramarathe45@gmail.com">
     <img src="https://img.shields.io/badge/Email-hitendramarathe45%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
